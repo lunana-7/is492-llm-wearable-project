@@ -2,7 +2,7 @@
 
 ## Prepared and checked
 
-- 4,021-word report before references/appendices, with all required sections and APA references.
+- 4,013-word report before references/appendices, with all required sections and APA references.
 - Track B benchmark executed on 800 released synthetic episodes and 9,600 generated vector frames.
 - Eight policy variants, episode-level CSV, bootstrap intervals, condition-level analysis, and lookup timing.
 - Four figures in PNG and SVG, generated from the saved results.

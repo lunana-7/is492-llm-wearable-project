@@ -1,4 +1,4 @@
-# Checkpoint 4: Name Check evaluation and final report
+# Checkpoint 4: ContextLens evaluation and final report
 
 **Authors:** Min Kim, Aman Bhaumik Joshi, Steven Wang, Neha Manishankar
 

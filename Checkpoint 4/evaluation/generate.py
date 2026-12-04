@@ -59,7 +59,7 @@ def generate(out):
         files.append({'file':filename,'sha256':digest,'logical_sha256':logical})
         records.extend(episode_meta)
     (out/'episodes.json').write_text(json.dumps(records,indent=2)+'\n')
-    manifest={'dataset':'Name Check policy benchmark v1','created_for':'Checkpoint 4, Track B',
+    manifest={'dataset':'ContextLens policy benchmark v1','created_for':'Checkpoint 4, Track B',
               'data_type':'synthetic normalized vectors; no real people, images, or device frames',
               'seeds':SEEDS,'dimension':128,'roster_identities':40,'templates_per_identity':3,
               'episodes':len(records),'frames_per_episode':12,'frame_interval_ms':100,

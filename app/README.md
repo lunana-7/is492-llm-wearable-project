@@ -1,4 +1,4 @@
-# Name Check application package
+# ContextLens application package
 
 The deployed browser app source is in `web/` and is mirrored from `Checkpoint 4/app/web/`. It uses static HTML/CSS/JavaScript and released synthetic scores; no backend, account, API key, camera, or model is required.
 

@@ -1,6 +1,6 @@
-# ContextLens / Name Check
+# ContextLens
 
-A semester project exploring consent-oriented wearable recognition and contextual memory. The latest prototype, Name Check, associates enrolled profiles with a glasses identity card. The final study isolates the matching and confirmation policy using released synthetic vectors.
+A semester project exploring consent-oriented wearable recognition and contextual memory. The current ContextLens prototype associates enrolled profiles with a glasses identity card. The final study isolates the matching and confirmation policy using released synthetic vectors.
 
 ## Checkpoint 4
 

@@ -1,6 +1,6 @@
-# Name Check: Checkpoint 4 artifacts
+# ContextLens: Checkpoint 4 artifacts
 
-Name Check is the Android wearable prototype developed from the team's earlier ContextLens project. It matches an enrolled face against a local roster and sends a name/description card to a Meta Ray-Ban Display lens. Checkpoint 4 adds a reproducible **synthetic matching-policy benchmark** and an interactive public replay.
+ContextLens is the Android wearable prototype developed from the team's earlier ContextLens project. It matches an enrolled face against a local roster and sends a name/description card to a Meta Ray-Ban Display lens. Checkpoint 4 adds a reproducible **synthetic matching-policy benchmark** and an interactive public replay.
 
 ## Start here
 

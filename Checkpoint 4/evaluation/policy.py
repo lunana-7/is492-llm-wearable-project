@@ -1,4 +1,4 @@
-"""Executable reference for Name Check's first-confirmation matching policy.
+"""Executable reference for ContextLens's first-confirmation matching policy.
 
 This module consumes vectors, not face photographs. `source` reproduces the
 candidate retention on invalid frames at source commit a9e6d2c. `strict` resets

@@ -1,4 +1,4 @@
-# Final presentation: Name Check
+# Final presentation: ContextLens
 
 Eight slides prepared for a **7 minute 20 second** target talk, leaving approximately 40 seconds below the eight-minute cap for transitions. The editable presentation is attached to the Checkpoint 4 chat in ChatGPT Spaces (`page://page_0074ce2066508191b02284c5526067b3`). Export it as PowerPoint through the presentation UI if needed. Rendered slide previews and a local browser presentation are included here for repository access.
 

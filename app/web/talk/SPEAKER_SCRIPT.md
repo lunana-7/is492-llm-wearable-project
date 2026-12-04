@@ -2,7 +2,7 @@
 
 ## Slide 1 — 30 seconds
 
-“Our project is Name Check, the latest prototype in ContextLens. The wearable app aims to show a short profile card when an enrolled person is recognized. For this checkpoint, we focused on a narrower question: when should matching evidence be sufficient to show a name? Our new experiment uses generated vectors, so we will distinguish the policy findings from real-face accuracy and physical device performance.”
+“Our project is ContextLens. The wearable app aims to show a short profile card when an enrolled person is recognized. For this checkpoint, we focused on a narrower question: when should matching evidence be sufficient to show a name? Our new experiment uses generated vectors, so we will distinguish the policy findings from real-face accuracy and physical device performance.”
 
 Show the deployed link and repository. Introduce the four team members without assigning speaking roles that the team has not agreed upon.
 

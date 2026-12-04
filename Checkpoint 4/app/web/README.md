@@ -1,4 +1,4 @@
-# Name Check policy replay
+# ContextLens policy replay
 
 A buildless browser demo of the measured matching/confirmation policy. It replays eight recorded synthetic episodes from the released vector fixtures and displays the actual Track B benchmark results. No camera or microphone permissions, real profiles, account login, cookies, local storage, API keys, or model calls are required. The scope acknowledgement is about understanding synthetic fixtures, not biometric enrollment consent.
 
