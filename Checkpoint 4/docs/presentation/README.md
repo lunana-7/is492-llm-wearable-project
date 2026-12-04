@@ -2,7 +2,7 @@
 
 Eight slides prepared for a **7 minute 20 second** target talk, leaving approximately 40 seconds below the eight-minute cap for transitions. The editable presentation is attached to the Checkpoint 4 chat in ChatGPT Spaces (`page://page_0074ce2066508191b02284c5526067b3`). Export it as PowerPoint through the presentation UI if needed. Rendered slide previews and a local browser presentation are included here for repository access.
 
-Open `index.html` in a browser for the rendered presentation, or use the public presentation at https://namecheck-mink4-cp4.minkxyz.chatgpt.site/talk/. Use Left/Right or Page Up/Page Down to move between slides, and F for full screen. The images are previews of the editable Space deck, not a separate editable PowerPoint.
+Open `index.html` in a browser for the rendered presentation, or use the public presentation at https://www.datamin.org/name-check/talk/. Use Left/Right or Page Up/Page Down to move between slides, and F for full screen. The images are previews of the editable Space deck, not a separate editable PowerPoint.
 
 | Slide | Topic | Target interval |
 |---|---|---|

@@ -8,7 +8,7 @@ From the repository root:
 python3 -m http.server 8094 --directory app/web
 ```
 
-Public demo: https://namecheck-mink4-cp4.minkxyz.chatgpt.site
+Public demo: https://www.datamin.org/name-check
 
 The separate Android source and assembly instructions are in [`Checkpoint 4/app`](../Checkpoint%204/app/README.md). It retains the Meta sample/SDK licensing and requires a separately verified model, local Android tooling, and device credentials. This package does not claim that Android compilation or physical recognition was verified for CP4.
 

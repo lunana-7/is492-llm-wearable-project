@@ -5,7 +5,7 @@ Name Check is the Android wearable prototype developed from the team's earlier C
 ## Start here
 
 - [Final report](../docs/FINAL_REPORT.md): scope, related work, eight ablations, measured results, limitations, and references.
-- [Public demo](https://namecheck-mink4-cp4.minkxyz.chatgpt.site): generated signals and first-confirmation decisions. No camera/model access or real personal data.
+- [Public demo](https://www.datamin.org/name-check): generated signals and first-confirmation decisions. No camera/model access or real personal data.
 - [Benchmark and run commands](../evaluation/README.md).
 - [Android source assembly and requirements](android/README.md).
 - [Live deployment details](../LIVE_DEPLOYED_URL.md).

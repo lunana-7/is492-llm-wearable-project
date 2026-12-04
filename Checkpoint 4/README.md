@@ -4,7 +4,7 @@
 
 **Track:** B, controlled algorithmic evaluation of cosine matching and first-confirmation policy using generated normalized vectors.
 
-**[Public interactive demo](https://namecheck-mink4-cp4.minkxyz.chatgpt.site)**
+**[Public interactive demo](https://www.datamin.org/name-check)**
 
 ## Deliverables
 
