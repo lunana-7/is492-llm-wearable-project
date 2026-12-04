@@ -1,49 +1,37 @@
-# Speaking plan
+# ContextLens: speaker notes from the supplied HTML deck
 
-## Slide 1 — 30 seconds
+## Slide 1
 
-“Our project is ContextLens. The wearable app aims to show a short profile card when an enrolled person is recognized. For this checkpoint, we focused on a narrower question: when should matching evidence be sufficient to show a name? Our new experiment uses generated vectors, so we will distinguish the policy findings from real-face accuracy and physical device performance.”
+0:00–0:30. Hi, we’re Min, Aman, Steven and Neha, and this is ContextLens: smart glasses that show you the name of someone you’ve enrolled, so you don’t have to pull out your phone mid-conversation. Our whole checkpoint comes down to one question: when is the evidence strong enough to put a name on a face? One thing up front: this is a Track B algorithmic evaluation that uses synthetic vectors, not real faces. The live demo and the public repo are linked on this slide.
 
-Show the deployed link and repository. Introduce the four team members without assigning speaking roles that the team has not agreed upon.
+## Slide 2
 
-## Slide 2 — 70 seconds, including a 60-second demo
+0:30–2:00. Quick reminder of the problem: you forget someone’s name in the middle of a conversation, and checking your phone breaks the moment. ContextLens sends a short identity card to the glasses instead. Walk the pipeline: the glasses stream video, the phone detects and embeds the face, matches it against a small roster that people enrolled in, and only after two matching frames does a card reach the lens. This checkpoint evaluates the two boxes in the dashed bracket, the match and the confirmation rule. The panel below plays our highlight reel. Scene 1 is a clean confirmation. Scene 2 is the bug we found: the source policy keeps its candidate across an unusable frame and confirms anyway, while the strict reset waits. Scene 3 is the scary one: a persistent look-alike gets named. Scene 4 shows a three-frame gate outlasting a two-frame identity switch. For the full 60 seconds, open the live demo linked bottom right. These are illustrative traces at the fixture’s cosine targets, not camera footage.
 
-Explain the path from glasses video to phone detection/embedding, roster matching, confirmation, and a lens card. The green boxes identify the portion evaluated here.
+## Slide 3
 
-Open the public demo. Acknowledge the synthetic scope. Keep the interrupted scenario at threshold 0.60 and two frames. With the source policy, advance three frames: a match, an unusable frame, then another match confirms a name. Switch to strict reset and advance through the sequence: it abstains. Finally select the persistent-confuser scenario and show that two strong but semantically wrong matches still produce a false acceptance. This is a policy replay, not live recognition through the glasses.
+2:00–3:00. We picked Track B: an algorithmic evaluation of the decision policy. An episode is twelve observations ending in at most one first-confirmation decision. Eight conditions, a hundred episodes each, so 800 episodes and 9,600 frames: 500 where the person really is enrolled, 300 where they aren’t. The tiles show each condition’s shape: clean, borderline and weak signals; interrupted, where only frames zero and two are usable; identity switching, with two misleading frames up front; then three unknown types: random, a single transient confuser, and a persistent confuser that sits just above threshold the whole time. We compared eight variants against the source baseline: strict reset, one, two or three frames, three other thresholds, and a top-two margin. The metrics are precision, recall and F1 over the known episodes, false accepts over the unknowns, and bootstrap intervals that resample whole episodes. Be clear about this: the cosine distributions are constructed, not learned from real faces, and we ran no Track A user study this checkpoint.
 
-## Slide 3 — 50 seconds
+## Slide 4
 
-“The released workload has 800 episodes, each with twelve frames. Five conditions represent known identities and three represent unknowns. We use 40 generated identities per seed and four seeds. The eight variants change the threshold, streak length, invalid-frame reset, or score margin. Each condition contains 100 episodes. The distributions deliberately stress different kinds of failure, so the resulting percentages describe those fixtures.”
+3:00–4:00. Read the counts, not just the F1. Each row is one variant: cyan is correct known identifications out of 500, striped amber is wrong names, the gap is misses, and the white bar is unknown people accepted out of 300. Click one: source versus strict. Strict F1 drops from 60.3 to 44.8, and that’s on purpose: the source was confirming 100 interrupted episodes across a gap, so the label was right but the evidence broke the rule. Click two: the three-frame gate removes all 100 early wrong names, because the switching fixture misleads for exactly two frames. That’s a property of how we built the fixture, not a general guarantee. Click three: both two-frame variants accept 100 of 300 unknowns. Every persistent confuser gets through, because repeating a misleading signal produces agreement but no new evidence. The margin row changes nothing, because our fixtures have no close second-best competitors. These percentages describe this synthetic workload, not real faces.
 
-Mention the raw outcomes and run scripts, and explain that a bootstrap resamples episodes rather than pretending every frame is independent.
+## Slide 5
 
-## Slide 4 — 70 seconds
+4:00–4:30. Two more quantitative views. Left: the threshold sweep with strict two-frame confirmation. Raising τ from 0.60 to 0.70 cuts unknown accepts from 100 to 15, but correct identifications fall from 202 to 106. At 0.80, zero unknowns get through on these 300 fixtures, which is not proof of a zero error rate. Click: recall isn’t monotonic. Going from 0.70 to 0.80, correct rises from 106 to 146, because a stricter bar rejects the early wrong candidate and lets the right identity become the first confirmation. Right: lookup cost. The median is 0.084 milliseconds at our 40-identity scale and grows with the roster. That’s a tiny fraction of the assumed 100 ms frame interval, but it covers lookup only: neural inference, camera transport, display, and battery weren’t measured. The experiment made zero API calls, which says nothing about the cost of the whole project.
 
-“F1 changes with the confirmation rule, but one score does not summarize safety. The source policy gets credit for interrupted known episodes even though it violates the intended consecutive-frame contract. Strict reset loses those nominal matches. Three-frame confirmation avoids the specifically constructed two-frame wrong-identity run, but it still accepts persistent unknown confusers. At threshold 0.60, both two-frame variants accept 100 of 300 unknown episodes.”
+## Slide 6
 
-Explain the denominator and avoid presenting these rates as measured accuracy on people. If asked why the strict fix lowers F1, point to the label/contract distinction.
+4:30–5:45. Our qualitative insights come from reading failure traces, not interviews. We ran no participant study this checkpoint, so we’re not claiming user themes. Here’s the counterexample that broke the source policy. Frame one is a valid match for Profile 24. Frame two is unusable: the frame copy failed or the crop was rejected. Frame three matches Profile 24 again. The source keeps its candidate across the bad frame, so the streak goes one, holds at one, then two, and it confirms. The rule said consecutive frames, and these weren’t. It happened in all 100 interrupted episodes. Our patch in LiveRecognizer.kt resets the candidate and streak in both of those branches, so strict goes one, zero, one, and waits. Click for the four themes we found across all traces: state continuity is a correctness issue; persistent confusion is a representation issue; early commitment means the first accepted name can block better evidence; and a correct label can hide a broken safety rule.
 
-## Slide 5 — 55 seconds
+## Slide 7
 
-Walk through the three observations: valid match at 0 ms, unusable frame at 100 ms, and valid match at 200 ms. These timestamps are assumed synthetic spacing. The source retains the first candidate and confirms. The patch resets candidate and streak after failed frame copies and unusable crops. Across all 100 interrupted fixtures, source confirms and strict reset abstains.
+5:45–6:40. Here’s exactly where our evidence stops. On the left is what we measured: the matching and first-confirmation logic, outcomes under constructed confusers and interruptions, host CPU lookup time, and twelve passing portable tests. On the right is what we did not establish: real-face accuracy or demographic fairness, camera-to-lens latency, whether the Android project compiles and behaves correctly on the glasses, and consent, usability and trust. Three ethics points. First, the hallucination-like risk: an identity card looks more authoritative than the similarity score behind it, and persistent confusers produce fluent, wrong names, so a name should be treated as a proposal. Second, privacy: the public demo requests no camera or microphone and makes no model calls. The app encrypts profiles with AES-GCM backed by Android Keystore, but there is a plaintext fallback after a decryption error that needs review. Third, the consent screen is still planned, we have no demographic data so we make no fairness claim, and the provenance of the model weights still needs verifying.
 
-“These are engineering observations from trace inspection, not user interview themes. A correct final label does not prove that the system used the evidence promised by its interface.”
+## Slide 8
 
-## Slide 6 — 55 seconds
+6:40–7:30. What worked: a portable Python reference of the Kotlin decision path let us test the logic without the phone; fixed seeds and content hashes made every run repeatable; reporting counts with denominators exposed trade-offs a single F1 would hide; and building the replay to show failures, not just the happy path. What broke: the source carried its candidate across invalid frames; the 0.08 margin changed no outcome, because our fixtures lacked close competitors; persistent confusers beat every streak length we tried; and we couldn’t compile Android or test on glasses in this environment. On prompt design: the current card shows stored text, so no LLM sits in the identity decision. The earlier Qwen quote module stays behind a schema and explicit human review. For non-determinism we fixed every seed and hashed the arrays. And the human–AI lesson: a card looks more certain than the score behind it, so the interface should show uncertainty and anything consequential needs an independent check.
 
-State what the evaluation does not establish: physical recognition accuracy, demographic robustness, end-to-end latency, or user trust. The current Android sources were assembled into a build layout but were not compiled or exercised on glasses here. Model provenance and licensing remain a prerequisite for a redistributable recognition package. Local encryption does not replace informed consent, withdrawal, or retention rules.
+## Slide 9
 
-Emphasize that the browser demonstration collects no biometric information and does not request camera access.
-
-## Slide 7 — 55 seconds
-
-“The recorded host median for matching at 40 identities is 0.083708 milliseconds, rounded to 0.084. That is a Python/NumPy lookup measurement over 200 runs after warm-up. It excludes the detector, embedding model, transport, and lens. We therefore cannot use it as a glasses response-time claim.”
-
-Explain the engineering lessons: reset failed state explicitly, inspect errors by condition, publish denominators, and preserve raw outcomes. No provider API calls occurred in this benchmark, but that does not make hardware or development costs zero.
-
-## Slide 8 — 55 seconds
-
-“The current contribution is a specific state patch, a reproducible benchmark, and a public replay that exposes both useful behavior and failure. The next evidence layer is model provenance, a validated Android build, consented image calibration, physical timing, and observation of how people react to incorrect cards.”
-
-Close with: “Repeated agreement helps with transient noise. Persistent confusers require stronger evidence.” Finish at approximately 7:20, leaving transition time before eight minutes.
+7:30–8:00. Where this goes next: establish where the model weights come from and get the Android build compiling and running on the glasses; calibrate thresholds on consented real images; measure true camera-to-lens timing; and only then run the device protocol we’ve drafted, to see how people react when the card is wrong. Everything is open source: the fixtures, the generator, all eight variants, the per-episode outcomes, the figures, the tests and the replay. Our conclusion in one line: repeated agreement filters transient noise, but persistent confusers need stronger evidence than a streak. What we can support is a specific state-reset fix and an auditable benchmark. Thank you, and we’re happy to take questions.

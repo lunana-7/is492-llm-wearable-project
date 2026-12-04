@@ -2,9 +2,9 @@
 
 **Public URL:** https://www.datamin.org/name-check/
 
-**Public eight-slide presentation:** https://www.datamin.org/name-check/talk/
+**Public nine-slide presentation:** https://www.datamin.org/name-check/talk/
 
-Hosted on Min Kim’s datamin.org website. Deployment source: `lunana-7/minkim-newwebsite`, commit `2a92c44ad74961ff3431266534893a5706f4de8f`, static assets under `public/name-check/`.
+Hosted on Min Kim’s datamin.org website. Deployment source: `lunana-7/minkim-newwebsite`, commit `2463d50342c9c02ea2bc023af957fe206561ad75`, static assets under `public/name-check/`.
 
 The application replays generated similarity signals through the source and strict confirmation policies and displays the recorded benchmark results. It requests no camera or microphone access and collects no real biometric information. It does not execute the Android face detector/model or control physical glasses.
 

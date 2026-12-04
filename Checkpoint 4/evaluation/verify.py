@@ -52,13 +52,15 @@ def verify():
             dest=unquote(raw.split('#')[0])
             if not (p.parent/dest).exists():missing.append({'file':str(p.relative_to(ROOT)),'link':raw})
     assert not missing,missing
-    slides=list((CP4/'docs/presentation').glob('slide-*.png'));assert len(slides)==8
+    deck=(CP4/'docs/presentation/index.html').read_text()
+    slides=re.findall(r'<section\b',deck);assert len(slides)==9
+    assert not list((CP4/'docs/presentation').glob('slide-*.png'))
     assert json.loads((CP4/'docs/results/deployment.json').read_text())['status']=='succeeded'
     assert (CP4/'docs/results/policy-tests.txt').read_text().rstrip().endswith('OK')
     result={'date':'2026-12-03','report_words_before_references':words,
             'report_words_including_references_appendices':len(re.findall(r"\b[\w'-]+\b",report)),
             'fixture_files_verified':len(manifest['files']),'episodes':800,'frames':9600,
-            'episode_variant_rows':len(records),'portable_policy_tests':12,'slide_previews':8,
+            'episode_variant_rows':len(records),'portable_policy_tests':12,'presentation_slides':len(slides),
             'metrics_recomputed_independently':metrics,'report_placeholders':0,'local_report_links_valid':True,
             'reproduction':'Separate fixture generation and full benchmark run matched all logical array hashes, episode CSV bytes, ablation metrics and intervals. Host timing was intentionally not required to match.',
             'web_checks':'Public root, JSON data, SVG figures returned HTTP 200. Browser replay confirmed strict interrupted abstention and persistent false acceptance. Presentation Next/Previous navigation worked. Browser error/warning log was empty.',

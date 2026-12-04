@@ -9,7 +9,7 @@
 - Twelve passing portable policy tests; source patch for invalid-frame candidate reset.
 - Android source-assembly helper and explicit build/model provenance notes.
 - Public interactive policy demo with deployment record.
-- Eight-slide presentation, speaker plan, and rendered browser presentation.
+- Nine-slide HTML presentation supplied by the user, with animations and speaker notes.
 
 ## Required human/publication steps
 

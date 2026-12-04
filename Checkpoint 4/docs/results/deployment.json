@@ -3,12 +3,12 @@
   "presentation_url": "https://www.datamin.org/name-check/talk/",
   "provider": "Vercel / datamin.org",
   "source_repository": "https://github.com/lunana-7/minkim-newwebsite",
-  "source_commit": "2a92c44ad74961ff3431266534893a5706f4de8f",
-  "github_deployment_id": 8277698429,
+  "source_commit": "2463d50342c9c02ea2bc023af957fe206561ad75",
+  "github_deployment_id": 8277969232,
   "status": "succeeded",
   "audience": "public",
   "scope": "Static synthetic-policy replay; no camera/model/glasses access.",
-  "verification": "Vercel reported success. Public demo loaded fixtures and advanced a frame. Public presentation advanced from slide 1 to 2 and the 1280px slide image loaded. No demo browser errors or warnings.",
+  "verification": "Vercel reported success. Supplied nine-slide HTML deck loaded at the public talk URL; slide navigation, speaker notes, embedded illustration, and final-slide deep link were checked. No browser errors or warnings.",
   "archived_sites_deployment": {
     "public_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site",
     "project_id": "appgprj_6b12032147f4819193b514e5c8c768bc",
@@ -20,5 +20,6 @@
     "scope": "Static synthetic-policy replay; no camera/model/glasses access.",
     "completed_at_utc": "2026-12-04T00:29:21.671583+00:00",
     "presentation_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site/talk/"
-  }
+  },
+  "presentation_format": "User-supplied nine-slide HTML deck, replacing the prior PNG/Spaces deck."
 }
