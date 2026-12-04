@@ -4,7 +4,7 @@
 
 **Public nine-slide presentation:** https://www.datamin.org/contextlens/talk/
 
-Hosted on Min Kim’s datamin.org website. Deployment source: `lunana-7/minkim-newwebsite`, commit `6254452c7b6ba4714ce05e9bbd39338b0da337ba`, static assets under `public/contextlens/`.
+Hosted on Min Kim’s datamin.org website. Deployment source: `lunana-7/minkim-newwebsite`, commit `41f5fe7920d38d8192caf10e3e372fb79bf58775`, static assets under `public/contextlens/`.
 
 The application replays generated similarity signals through the source and strict confirmation policies and displays the recorded benchmark results. It requests no camera or microphone access and collects no real biometric information. It does not execute the Android face detector/model or control physical glasses.
 
