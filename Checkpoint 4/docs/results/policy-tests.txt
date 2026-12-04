@@ -1,0 +1,17 @@
+test_abstention (test_policy.PolicyTests.test_abstention) ... ok
+test_below_threshold_resets (test_policy.PolicyTests.test_below_threshold_resets) ... ok
+test_identity_switch_resets (test_policy.PolicyTests.test_identity_switch_resets) ... ok
+test_invalid_frame_resets (test_policy.PolicyTests.test_invalid_frame_resets) ... ok
+test_margin_rejection (test_policy.PolicyTests.test_margin_rejection) ... ok
+test_max_over_templates (test_policy.PolicyTests.test_max_over_templates) ... ok
+test_nonfinite_rejected (test_policy.PolicyTests.test_nonfinite_rejected) ... ok
+test_normalization (test_policy.PolicyTests.test_normalization) ... ok
+test_source_gap_counterexample (test_policy.PolicyTests.test_source_gap_counterexample) ... ok
+test_threshold_inclusive (test_policy.PolicyTests.test_threshold_inclusive) ... ok
+test_two_frame_confirmation (test_policy.PolicyTests.test_two_frame_confirmation) ... ok
+test_zero_rejected (test_policy.PolicyTests.test_zero_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.014s
+
+OK

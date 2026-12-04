@@ -1,0 +1,2 @@
+Assembled source project: /private/tmp/cp4-mink4/android-source-verified
+Source assembly is not a successful Android build or a device verification.

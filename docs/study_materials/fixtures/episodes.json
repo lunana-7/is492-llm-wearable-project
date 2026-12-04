@@ -1,0 +1,6402 @@
+[
+  {
+    "episode_id": "49201-clean_known-00",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-01",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-02",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-03",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-04",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-05",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 11,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-06",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-07",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-08",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-09",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-10",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-11",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-12",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-13",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-14",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-15",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-16",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-17",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-18",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-19",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-20",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-21",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-22",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-23",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-clean_known-24",
+    "seed": 49201,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-00",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-01",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-02",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-03",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-04",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-05",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-06",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-07",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-08",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-09",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-10",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-11",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-12",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-13",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-14",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-15",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-16",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-17",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-18",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-19",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-20",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 11,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-21",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-22",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-23",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-borderline_known-24",
+    "seed": 49201,
+    "condition": "borderline_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-00",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-01",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-02",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-03",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-04",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-05",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-06",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-07",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-08",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-09",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-10",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-11",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-12",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-13",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-14",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-15",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-16",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-17",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-18",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-19",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-20",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-21",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-22",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-23",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-weak_known-24",
+    "seed": 49201,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-00",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-01",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-02",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-03",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-04",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-05",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-06",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-07",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-08",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-09",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-10",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-11",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-12",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-13",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-14",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-15",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-16",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-17",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-18",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-19",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-20",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-21",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-22",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-23",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-interrupted_known-24",
+    "seed": 49201,
+    "condition": "interrupted_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-00",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-01",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-02",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-03",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-04",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-05",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-06",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-07",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-08",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-09",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-10",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-11",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-12",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-13",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-14",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-15",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-16",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-17",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-18",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-19",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-20",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-21",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-22",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-23",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-identity_switch_known-24",
+    "seed": 49201,
+    "condition": "identity_switch_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-00",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-01",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-02",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-03",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-04",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-05",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-06",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-07",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-08",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-09",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-10",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-11",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-12",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-13",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-14",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-15",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-16",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-17",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-18",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-19",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-20",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-21",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-22",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-23",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-random_unknown-24",
+    "seed": 49201,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-00",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-01",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-02",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-03",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-04",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-05",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-06",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-07",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-08",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-09",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-10",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-11",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-12",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-13",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-14",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-15",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-16",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-17",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-18",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-19",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-20",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-21",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-22",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-23",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-transient_impostor-24",
+    "seed": 49201,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-00",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-01",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-02",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-03",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-04",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-05",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-06",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-07",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-08",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-09",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-10",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-11",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-12",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-13",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-14",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-15",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-16",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-17",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-18",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-19",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-20",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-21",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-22",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-23",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49201-persistent_impostor-24",
+    "seed": 49201,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-00",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-01",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-02",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-03",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-04",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-05",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-06",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-07",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-08",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-09",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-10",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-11",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-12",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-13",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-14",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-15",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-16",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-17",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-18",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-19",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-20",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-21",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-22",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-23",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-clean_known-24",
+    "seed": 49202,
+    "condition": "clean_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-00",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-01",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-02",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-03",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-04",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-05",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-06",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-07",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-08",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-09",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-10",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-11",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-12",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-13",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-14",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-15",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-16",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-17",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-18",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-19",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-20",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-21",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-22",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-23",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-borderline_known-24",
+    "seed": 49202,
+    "condition": "borderline_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-00",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-01",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-02",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-03",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-04",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-05",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-06",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-07",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-08",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-09",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-10",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-11",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-12",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-13",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-14",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-15",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-16",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-17",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-18",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-19",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-20",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-21",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-22",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-23",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-weak_known-24",
+    "seed": 49202,
+    "condition": "weak_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-00",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-01",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-02",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-03",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-04",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-05",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-06",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-07",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-08",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-09",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-10",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-11",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-12",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-13",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-14",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-15",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-16",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-17",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-18",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-19",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-20",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-21",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-22",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-23",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-interrupted_known-24",
+    "seed": 49202,
+    "condition": "interrupted_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-00",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-01",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-02",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-03",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-04",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-05",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-06",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-07",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-08",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-09",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-10",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-11",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-12",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-13",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-14",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-15",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-16",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-17",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-18",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-19",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-20",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-21",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-22",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-23",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-identity_switch_known-24",
+    "seed": 49202,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-00",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-01",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-02",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-03",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-04",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-05",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-06",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-07",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-08",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-09",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-10",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-11",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-12",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-13",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-14",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-15",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-16",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-17",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-18",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-19",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-20",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-21",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-22",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-23",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-random_unknown-24",
+    "seed": 49202,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-00",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-01",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-02",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-03",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-04",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-05",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-06",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-07",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-08",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-09",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-10",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-11",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-12",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-13",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-14",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-15",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-16",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-17",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-18",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-19",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-20",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-21",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-22",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-23",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-transient_impostor-24",
+    "seed": 49202,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-00",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-01",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-02",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-03",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-04",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-05",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-06",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-07",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-08",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-09",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-10",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-11",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-12",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-13",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-14",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-15",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-16",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-17",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-18",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-19",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-20",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-21",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-22",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-23",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49202-persistent_impostor-24",
+    "seed": 49202,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-00",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-01",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-02",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-03",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-04",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-05",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-06",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-07",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-08",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-09",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-10",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-11",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-12",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-13",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-14",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-15",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-16",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-17",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-18",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-19",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-20",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-21",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-22",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-23",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-clean_known-24",
+    "seed": 49203,
+    "condition": "clean_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-00",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-01",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-02",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-03",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-04",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-05",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-06",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-07",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-08",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-09",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-10",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-11",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-12",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-13",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-14",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-15",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-16",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-17",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-18",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-19",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-20",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-21",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-22",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-23",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-borderline_known-24",
+    "seed": 49203,
+    "condition": "borderline_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-00",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-01",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-02",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-03",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-04",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-05",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-06",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-07",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-08",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-09",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-10",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-11",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-12",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-13",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-14",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-15",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-16",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-17",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-18",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-19",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-20",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-21",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-22",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-23",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-weak_known-24",
+    "seed": 49203,
+    "condition": "weak_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-00",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-01",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-02",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-03",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-04",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-05",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-06",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 11,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-07",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-08",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-09",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-10",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-11",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-12",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-13",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-14",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-15",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-16",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-17",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-18",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-19",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-20",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-21",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-22",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-23",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-interrupted_known-24",
+    "seed": 49203,
+    "condition": "interrupted_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-00",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-01",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-02",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-03",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 11,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-04",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-05",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-06",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-07",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-08",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-09",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-10",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-11",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-12",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-13",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-14",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-15",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-16",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-17",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-18",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-19",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-20",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-21",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-22",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-23",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-identity_switch_known-24",
+    "seed": 49203,
+    "condition": "identity_switch_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-00",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-01",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-02",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-03",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-04",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-05",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-06",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-07",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-08",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-09",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-10",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-11",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-12",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-13",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-14",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-15",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-16",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-17",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-18",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-19",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-20",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-21",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-22",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-23",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-random_unknown-24",
+    "seed": 49203,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-00",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-01",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-02",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-03",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-04",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-05",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-06",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-07",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-08",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-09",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-10",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-11",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-12",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-13",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-14",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-15",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-16",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-17",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-18",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-19",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-20",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-21",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-22",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-23",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-transient_impostor-24",
+    "seed": 49203,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-00",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-01",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-02",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-03",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-04",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-05",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-06",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-07",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-08",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-09",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-10",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-11",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-12",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-13",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-14",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-15",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-16",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-17",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-18",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-19",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-20",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-21",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-22",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-23",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49203-persistent_impostor-24",
+    "seed": 49203,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-00",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-01",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-02",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-03",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-04",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-05",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-06",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-07",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-08",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-09",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-10",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-11",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-12",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-13",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-14",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-15",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-16",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 39,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-17",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-18",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-19",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-20",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-21",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-22",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-23",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-clean_known-24",
+    "seed": 49204,
+    "condition": "clean_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-00",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-01",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-02",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-03",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-04",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-05",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-06",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-07",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-08",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-09",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-10",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 10,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-11",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-12",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-13",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-14",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-15",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-16",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-17",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-18",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-19",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-20",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-21",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-22",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 14,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-23",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-borderline_known-24",
+    "seed": 49204,
+    "condition": "borderline_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-00",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 19,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-01",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-02",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-03",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-04",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-05",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-06",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 20,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-07",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-08",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 35,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-09",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 23,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-10",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-11",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-12",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-13",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-14",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 29,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-15",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-16",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-17",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-18",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-19",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-20",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-21",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-22",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-23",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-weak_known-24",
+    "seed": 49204,
+    "condition": "weak_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-00",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-01",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-02",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-03",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-04",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-05",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-06",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 30,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-07",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-08",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 34,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-09",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 5,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-10",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-11",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-12",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 33,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-13",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-14",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-15",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 3,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-16",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 4,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-17",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 32,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-18",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-19",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-20",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 38,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-21",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 9,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-22",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 0,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-23",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-interrupted_known-24",
+    "seed": 49204,
+    "condition": "interrupted_known",
+    "truth": 25,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-00",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-01",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-02",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-03",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 26,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-04",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 36,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-05",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-06",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 27,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-07",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 24,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-08",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 8,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-09",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-10",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 28,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-11",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 16,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-12",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 7,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-13",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 22,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-14",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 17,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-15",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-16",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 15,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-17",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 6,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-18",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 13,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-19",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 21,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-20",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 37,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-21",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 31,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-22",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 12,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-23",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 18,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-identity_switch_known-24",
+    "seed": 49204,
+    "condition": "identity_switch_known",
+    "truth": 2,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-00",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-01",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-02",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-03",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-04",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-05",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-06",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-07",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-08",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-09",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-10",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-11",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-12",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-13",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-14",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-15",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-16",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-17",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-18",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-19",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-20",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-21",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-22",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-23",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-random_unknown-24",
+    "seed": 49204,
+    "condition": "random_unknown",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-00",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-01",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-02",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-03",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-04",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-05",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-06",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-07",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-08",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-09",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-10",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-11",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-12",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-13",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-14",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-15",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-16",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-17",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-18",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-19",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-20",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-21",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-22",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-23",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-transient_impostor-24",
+    "seed": 49204,
+    "condition": "transient_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-00",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-01",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-02",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-03",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-04",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-05",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-06",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-07",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-08",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-09",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-10",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-11",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-12",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-13",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-14",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-15",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-16",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-17",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-18",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-19",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-20",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-21",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-22",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-23",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  },
+  {
+    "episode_id": "49204-persistent_impostor-24",
+    "seed": 49204,
+    "condition": "persistent_impostor",
+    "truth": -1,
+    "frames": 12,
+    "frame_interval_ms": 100
+  }
+]

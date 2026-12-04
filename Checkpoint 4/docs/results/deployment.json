@@ -1,0 +1,12 @@
+{
+  "public_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site",
+  "project_id": "appgprj_6b12032147f4819193b514e5c8c768bc",
+  "version_id": "appgprj_6b12032147f4819193b514e5c8c768bc~appgver_5d156dcd46b881919bd30857ef8c0a34",
+  "deployment_id": "appgdep_6b12095d498c81919c68ebe732287512",
+  "source_commit": "5cb03d3a195229b38cf5fcf0d0a3a15d868bdb3e",
+  "status": "succeeded",
+  "audience": "public",
+  "scope": "Static synthetic-policy replay; no camera/model/glasses access.",
+  "completed_at_utc": "2026-12-04T00:29:21.671583+00:00",
+  "presentation_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site/talk/"
+}

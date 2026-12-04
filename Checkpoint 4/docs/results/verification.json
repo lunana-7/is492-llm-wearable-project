@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-03",
+  "report_words_before_references": 4021,
+  "report_words_including_references_appendices": 4414,
+  "fixture_files_verified": 4,
+  "episodes": 800,
+  "frames": 9600,
+  "episode_variant_rows": 6400,
+  "portable_policy_tests": 12,
+  "slide_previews": 8,
+  "metrics_recomputed_independently": [
+    {
+      "variant": "source_t060_s2",
+      "correct_known": 302,
+      "wrong_known": 100,
+      "unknown_accepted": 100,
+      "f1": 0.6027944111776447
+    },
+    {
+      "variant": "strict_t060_s2",
+      "correct_known": 202,
+      "wrong_known": 100,
+      "unknown_accepted": 100,
+      "f1": 0.4478935698447894
+    },
+    {
+      "variant": "single_t060_s1",
+      "correct_known": 353,
+      "wrong_known": 100,
+      "unknown_accepted": 200,
+      "f1": 0.6123156981786645
+    },
+    {
+      "variant": "strict_t060_s3",
+      "correct_known": 284,
+      "wrong_known": 0,
+      "unknown_accepted": 100,
+      "f1": 0.6425339366515836
+    },
+    {
+      "variant": "strict_t050_s2",
+      "correct_known": 299,
+      "wrong_known": 100,
+      "unknown_accepted": 100,
+      "f1": 0.5985985985985987
+    },
+    {
+      "variant": "strict_t070_s2",
+      "correct_known": 106,
+      "wrong_known": 100,
+      "unknown_accepted": 15,
+      "f1": 0.29403606102635227
+    },
+    {
+      "variant": "strict_t080_s2",
+      "correct_known": 146,
+      "wrong_known": 54,
+      "unknown_accepted": 0,
+      "f1": 0.4171428571428571
+    },
+    {
+      "variant": "strict_t060_s2_margin008",
+      "correct_known": 202,
+      "wrong_known": 100,
+      "unknown_accepted": 100,
+      "f1": 0.4478935698447894
+    }
+  ],
+  "report_placeholders": 0,
+  "local_report_links_valid": true,
+  "reproduction": "Separate fixture generation and full benchmark run matched all logical array hashes, episode CSV bytes, ablation metrics and intervals. Host timing was intentionally not required to match.",
+  "web_checks": "Public root, JSON data, SVG figures returned HTTP 200. Browser replay confirmed strict interrupted abstention and persistent false acceptance. Presentation Next/Previous navigation worked. Browser error/warning log was empty.",
+  "limits": [
+    "Synthetic vectors only; no face-model inference or participant outcomes.",
+    "Source assembly succeeded; no Android compile or physical-glasses run.",
+    "Oral presentation and Canvas/forum submission require human completion."
+  ]
+}

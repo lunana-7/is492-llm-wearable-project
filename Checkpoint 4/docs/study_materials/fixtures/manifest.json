@@ -1,0 +1,50 @@
+{
+  "dataset": "Name Check policy benchmark v1",
+  "created_for": "Checkpoint 4, Track B",
+  "data_type": "synthetic normalized vectors; no real people, images, or device frames",
+  "seeds": [
+    49201,
+    49202,
+    49203,
+    49204
+  ],
+  "dimension": 128,
+  "roster_identities": 40,
+  "templates_per_identity": 3,
+  "episodes": 800,
+  "frames_per_episode": 12,
+  "frame_interval_ms": 100,
+  "conditions": [
+    "clean_known",
+    "borderline_known",
+    "weak_known",
+    "interrupted_known",
+    "identity_switch_known",
+    "random_unknown",
+    "transient_impostor",
+    "persistent_impostor"
+  ],
+  "files": [
+    {
+      "file": "fixture-49201.npz",
+      "sha256": "a933714ab339cf6a552f087fe4b2b67f456d2571806e3a85b16cb1941412aefb",
+      "logical_sha256": "687c4a7c3618e37315d628f49901c8106d4ff6b32ce4b94360ffd41d04db6fd5"
+    },
+    {
+      "file": "fixture-49202.npz",
+      "sha256": "f9e4189ced8eaca442af911f25aa0f59c3fbce681ff2e246829006274ff6b617",
+      "logical_sha256": "72e07f8001598d2efd1df601f6f036655ab07ddcd834191400fb38dbefc7fc07"
+    },
+    {
+      "file": "fixture-49203.npz",
+      "sha256": "9855c9ac2823888de7a9dd41e3827ab4a4209ad4e31df1e586185605c802343e",
+      "logical_sha256": "c6e0fdd587460721b2e805a2b61b4f826b4beaae68da15ce10cb252ee4ed3b4a"
+    },
+    {
+      "file": "fixture-49204.npz",
+      "sha256": "9e63ee4d82122094d968facf5c97708c54982a55d7a6cf978df31ec1ae0779fa",
+      "logical_sha256": "9c59ec13138fd80db4e38f99912a4f1af7784ef1276d0caeef7401e525c60a5b"
+    }
+  ],
+  "limits": "Cosine distributions are deliberately constructed stress conditions, not estimates of FaceNet performance, face demographics, or physical distance."
+}

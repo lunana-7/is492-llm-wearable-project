@@ -38,7 +38,8 @@ object RosterStore {
             }
     }
 
-    // Placeholder. We will set this from your same-person vs different-person numbers.
+    // Provisional operating threshold inherited from the prototype.
+    // The CP4 policy study tests sensitivity; it does not calibrate real face distributions.
     var threshold = 0.60f
 
     private val people = mutableListOf<Person>()

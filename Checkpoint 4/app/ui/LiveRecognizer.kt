@@ -106,6 +106,9 @@ object LiveRecognizer {
                 val grabbed = grab(surface, bmp)
                 val t1 = SystemClock.elapsedRealtime()
                 if (!grabbed) {
+                    // A failed frame breaks consecutiveness; never reuse an earlier candidate.
+                    candidate = null
+                    streak = 0
                     failures++
                     if (failures >= 3) text = "Frame copy failed"
                 } else {
@@ -134,6 +137,10 @@ object LiveRecognizer {
                             "grab=${t1 - t0}ms detect=${t2 - t1}ms embed+match=${t3 - t2}ms total=${t3 - t0}ms"
                         )
                         if (result == null) {
+                            // A rejected crop must also break the confirmation streak.
+                            candidate = null
+                            streak = 0
+                            DisplayHelper.clear()
                             text = "Face too small"
                         } else {
                             val (person, score) = result
