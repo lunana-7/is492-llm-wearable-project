@@ -5,7 +5,7 @@ A semester project exploring consent-oriented wearable recognition and contextua
 ## Checkpoint 4
 
 - **[Final report](docs/FINAL_REPORT.md)**
-- **[Public interactive demo](https://www.datamin.org/name-check)**
+- **[Public interactive demo](https://www.datamin.org/contextlens)**
 - [Browser app](app/README.md)
 - [Evaluation scripts](Checkpoint%204/evaluation/README.md)
 - [Protocol and released dataset](docs/study_materials/PROTOCOL.md)

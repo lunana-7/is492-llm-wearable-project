@@ -243,7 +243,7 @@ a { color: inherit; }
 <p class="tagline rise" style="--i:4;width:860px">When is the evidence strong enough to put a name on a face?</p>
 <p class="fog rise" style="--i:5">Min Kim · Aman Bhaumik Joshi · Steven Wang · Neha Manishankar</p>
 <div class="links rise" style="--i:6">
-<p class="mono small"><span class="cyan">DEMO ↗</span> <a target="_blank" rel="noopener" href="https://www.datamin.org/name-check/">www.datamin.org/name-check/</a></p>
+<p class="mono small"><span class="cyan">DEMO ↗</span> <a target="_blank" rel="noopener" href="https://www.datamin.org/contextlens/">www.datamin.org/contextlens/</a></p>
 <p class="mono small"><span class="cyan">CODE ↗</span> <a target="_blank" rel="noopener" href="https://github.com/lunana-7/is492-llm-wearable-project">github.com/lunana-7/is492-llm-wearable-project</a></p>
 </div>
 </div>
@@ -300,7 +300,7 @@ a { color: inherit; }
 <p class="node-sub">Name + description</p>
 </div>
 <iframe class="xembed" data-embed="0" title="Live policy replay" style="position:absolute;top:532px;left:128px;width:1664px;height:404px;box-sizing:border-box;border:0;background:transparent" sandbox="allow-scripts"></iframe>
-<div class="foot fade" style="--i:9"><p>Replay: illustrative traces · synthetic scores</p><p><span class="cyan">LIVE ↗</span> www.datamin.org/name-check/</p></div>
+<div class="foot fade" style="--i:9"><p>Replay: illustrative traces · synthetic scores</p><p><span class="cyan">LIVE ↗</span> www.datamin.org/contextlens/</p></div>
 <aside>0:30–2:00. Quick reminder of the problem: you forget someone’s name in the middle of a conversation, and checking your phone breaks the moment. ContextLens sends a short identity card to the glasses instead. Walk the pipeline: the glasses stream video, the phone detects and embeds the face, matches it against a small roster that people enrolled in, and only after two matching frames does a card reach the lens. This checkpoint evaluates the two boxes in the dashed bracket, the match and the confirmation rule. The panel below plays our highlight reel. Scene 1 is a clean confirmation. Scene 2 is the bug we found: the source policy keeps its candidate across an unusable frame and confirms anyway, while the strict reset waits. Scene 3 is the scary one: a persistent look-alike gets named. Scene 4 shows a three-frame gate outlasting a two-frame identity switch. For the full 60 seconds, open the live demo linked bottom right. These are illustrative traces at the fixture’s cosine targets, not camera footage.</aside>
 </section>
 
@@ -683,7 +683,7 @@ a { color: inherit; }
 </div>
 <p class="closing focus" style="--i:8">Repeated agreement filters <span class="cyan">transient noise</span>. Persistent confusers need <span class="amb">stronger evidence</span>.</p>
 <p class="mono small fog rise" style="--i:10">Open source: fixtures · generator · 8 variants · episode outcomes · figures · tests · replay</p>
-<div class="foot fade" style="--i:11"><p><span class="cyan">DEMO ↗</span> <a target="_blank" rel="noopener" href="https://www.datamin.org/name-check/">www.datamin.org/name-check/</a></p><p><span class="cyan">CODE ↗</span> <a target="_blank" rel="noopener" href="https://github.com/lunana-7/is492-llm-wearable-project">github.com/lunana-7/is492-llm-wearable-project</a></p></div>
+<div class="foot fade" style="--i:11"><p><span class="cyan">DEMO ↗</span> <a target="_blank" rel="noopener" href="https://www.datamin.org/contextlens/">www.datamin.org/contextlens/</a></p><p><span class="cyan">CODE ↗</span> <a target="_blank" rel="noopener" href="https://github.com/lunana-7/is492-llm-wearable-project">github.com/lunana-7/is492-llm-wearable-project</a></p></div>
 <aside>7:30–8:00. Where this goes next: establish where the model weights come from and get the Android build compiling and running on the glasses; calibrate thresholds on consented real images; measure true camera-to-lens timing; and only then run the device protocol we’ve drafted, to see how people react when the card is wrong. Everything is open source: the fixtures, the generator, all eight variants, the per-episode outcomes, the figures, the tests and the replay. Our conclusion in one line: repeated agreement filters transient noise, but persistent confusers need stronger evidence than a streak. What we can support is a specific state-reset fix and an auditable benchmark. Thank you, and we’re happy to take questions.</aside>
 </section>
 

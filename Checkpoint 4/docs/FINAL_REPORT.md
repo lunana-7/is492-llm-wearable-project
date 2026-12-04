@@ -8,7 +8,7 @@
 
 **Evaluation track:** B, algorithmic evaluation of matching and first-confirmation policy
 
-**Public interactive demo:** https://www.datamin.org/name-check
+**Public interactive demo:** https://www.datamin.org/contextlens
 
 **Repository baseline:** `a9e6d2c`, before the Checkpoint 4 evaluation additions
 

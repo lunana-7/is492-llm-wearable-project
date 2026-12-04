@@ -2,7 +2,7 @@
 
 The official deck is the user-supplied **ContextLens-Checkpoint4.html**, containing nine slides, animations, an embedded policy illustration, and speaker notes. It replaces the previous eight-slide presentation and rendered PNGs.
 
-- [Open the deployed deck](https://www.datamin.org/name-check/talk/)
+- [Open the deployed deck](https://www.datamin.org/contextlens/talk/)
 - [Download the HTML](ContextLens-Checkpoint4.html)
 - [Speaker notes](SPEAKER_SCRIPT.md)
 

@@ -1,14 +1,13 @@
 {
-  "public_url": "https://www.datamin.org/name-check/",
-  "presentation_url": "https://www.datamin.org/name-check/talk/",
+  "public_url": "https://www.datamin.org/contextlens/",
+  "presentation_url": "https://www.datamin.org/contextlens/talk/",
   "provider": "Vercel / datamin.org",
   "source_repository": "https://github.com/lunana-7/minkim-newwebsite",
-  "source_commit": "2463d50342c9c02ea2bc023af957fe206561ad75",
-  "github_deployment_id": 8277969232,
+  "source_commit": "6254452c7b6ba4714ce05e9bbd39338b0da337ba",
   "status": "succeeded",
   "audience": "public",
   "scope": "Static synthetic-policy replay; no camera/model/glasses access.",
-  "verification": "Vercel reported success. Supplied nine-slide HTML deck loaded at the public talk URL; slide navigation, speaker notes, embedded illustration, and final-slide deep link were checked. No browser errors or warnings.",
+  "verification": "Vercel deployment succeeded. ContextLens demo, HTML deck, fixture JSON and stylesheet returned HTTP 200. Legacy /name-check/ demo and talk paths redirect to /contextlens/. The demo base URL and deck links point to /contextlens/.",
   "archived_sites_deployment": {
     "public_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site",
     "project_id": "appgprj_6b12032147f4819193b514e5c8c768bc",
@@ -21,5 +20,6 @@
     "completed_at_utc": "2026-12-04T00:29:21.671583+00:00",
     "presentation_url": "https://namecheck-mink4-cp4.minkxyz.chatgpt.site/talk/"
   },
-  "presentation_format": "User-supplied nine-slide HTML deck, replacing the prior PNG/Spaces deck."
+  "presentation_format": "User-supplied nine-slide HTML deck, replacing the prior PNG/Spaces deck.",
+  "github_deployment_id": 8278004296
 }
